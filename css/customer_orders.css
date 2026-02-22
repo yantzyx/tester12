@@ -1,0 +1,36 @@
+/* customer_orders.css - Styles for the customer orders page */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+.bg-white {
+    background: #fff;
+}
+.rounded-xl {
+    border-radius: 1rem;
+}
+.border-gray-200 {
+    border: 1px solid #e5e7eb;
+}
+.shadow-md {
+    box-shadow: 0 4px 6px 0 rgba(16,30,54,0.08);
+}
+.text-gray-700 {
+    color: #334155;
+}
+.text-gray-900 {
+    color: #1e293b;
+}
+.text-gray-400 {
+    color: #94a3b8;
+}
+.text-blue-700 {
+    color: #2563eb;
+}
+.bg-gray-100 {
+    background: #f1f5f9;
+}
+.bg-gray-50 {
+    background: #f8fafc;
+}
